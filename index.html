@@ -86,7 +86,7 @@ footer a{color:var(--accent)}
   <header>
     <p class="eyebrow">Balle-Clorin · Streamlit apps</p>
     <h1>Vinyl Measurement Tools</h1>
-    <p class="lede">Browser-based analyzers for cartridge alignment, tonearm resonance and turntable speed stability. Upload a recording, get the numbers.</p>
+    <p class="lede">Browser-based analyzers and simulators for cartridge alignment, tonearm resonance and turntable speed stability. Upload a recording, get the numbers.</p>
     <p class="note">Free-tier Streamlit apps sleep when idle. If you see a "wake up" button, press it and wait a few seconds.</p>
   </header>
   <main id="apps"></main>
@@ -114,6 +114,9 @@ const APPS = [
   { group:"Vertical tracking angle", name:"DIN 45452 VTA Analyser", file:"din-45452-vta-analyser",
     desc:"UNDER CONSTRUCTION, STREAMLIT BUG. VTA from the 361 and 633 Hz tones of the DIN 45452 test record.",
     url:"https://din-45452-vta-analyser.streamlit.app" },
+  { group:"Simulation and correction", name:"Stylus SRA / VTA Mismatch Emulator and Corrector", file:"VTA-SRA-EMULATOR",
+    desc:"Simulates a line-contact stylus in the groove with independent SRA, VTA, HTA and zenith errors. Shows the resulting harmonic and IM distortion, generates distorted test WAVs, corrects recordings, and analyses the CBS STR-112 side B for VTA and HTA.",
+    url:"https://vta-sra-emulator-10.streamlit.app" },
   { group:"Azimuth, zenith and crosstalk", name:"MEROLEMEZ Azimuth", file:"merolemez-azim",
     desc:"Azimuth and crosstalk analysis of the MEROLEMEZ test record, separating VTA mismatch from true azimuth error.",
     url:"https://merolemez-azim.streamlit.app" },
